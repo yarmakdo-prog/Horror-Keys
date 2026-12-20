@@ -1,0 +1,14 @@
+name: HorrorKeys
+version: 1.0.0
+main: ua.horror.keys.HorrorKeys
+api-version: '26.2'
+author: Dymka8104
+
+commands:
+  hkeys:
+    description: HorrorKeys management
+    usage: /hkeys give <player> <key1-key5> | /hkeys bind <key1-key5>
+
+permissions:
+  horrorkeys.admin:
+    default: op
